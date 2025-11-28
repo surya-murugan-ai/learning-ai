@@ -1,0 +1,67 @@
+# --- ENV FILES ---
+.env
+*.env
+**/.env
+**/*.env
+
+# dotenv variants
+.env.*.local
+.env.local
+.env.development
+.env.production
+.env.test
+
+# --- PYTHON ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pkl
+*.egg-info/
+.env/     # virtualenv folder if exists
+venv/
+.envrc
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# --- NODE / REACT / VITE / JS ---
+node_modules/
+dist/
+build/
+.cache/
+.next/
+out/
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# --- TYPESCRIPT ---
+*.tsbuildinfo
+
+# --- FLUTTER ---
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.dart_tool/
+.packages
+pubspec.lock (optional, but usually kept)
+
+# --- GENERAL ---
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak
+
+# --- IDE FILES ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- OTHER ---
+coverage/
